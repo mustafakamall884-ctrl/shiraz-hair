@@ -1,0 +1,6 @@
+{
+  "name": "Shiraz Center — vCard QR",
+  "description": "تحويل بطاقة جهة الاتصال vCard الخاصة بمركز شيراز دهوك (Shiraz Hair Duhok) إلى باركود QR فاخر قابل للمسح والطباعة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

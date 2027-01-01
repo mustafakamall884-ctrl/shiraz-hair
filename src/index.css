@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cinzel", Georgia, serif;
+  --font-sans: "IBM Plex Sans Arabic", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-obsidian: #0b0a08;
+  --color-charcoal: #14120f;
+  --color-charcoal-elevated: #1b1813;
+  --color-gold: #c9a45c;
+  --color-gold-bright: #e4c98b;
+  --color-gold-deep: #8d6c2c;
+  --color-ivory: #f4efe6;
+  --color-ivory-muted: #aba394;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #0b0a08;
+  color: #f4efe6;
+  font-family: var(--font-sans);
+}
+
+body {
+  min-height: 100vh;
+  background-color: #0b0a08;
+  background-image:
+    radial-gradient(ellipse 80% 50% at 50% -15%, rgba(201, 164, 92, 0.11), transparent 70%),
+    radial-gradient(ellipse 60% 45% at 85% 90%, rgba(201, 164, 92, 0.05), transparent 65%);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Smooth focus visibility */
+:focus-visible {
+  outline: 2px solid #c9a45c;
+  outline-offset: 2px;
+}
+
+/* Print layout focuses solely on the luxury printable card */
+@media print {
+  @page {
+    size: portrait;
+    margin: 12mm;
+  }
+
+  body {
+    background: #ffffff !important;
+    background-image: none !important;
+    color: #0b0a08 !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only-card {
+    display: flex !important;
+    position: static !important;
+    width: 100% !important;
+    max-width: 440px !important;
+    margin: 0 auto !important;
+    box-shadow: none !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}
